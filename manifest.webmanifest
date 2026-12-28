@@ -1,0 +1,19 @@
+{
+  "name": "外科学 A（II）期末复习站",
+  "short_name": "外科学复习",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#10284b",
+  "description": "外科学期末复习、知识点搜索与互动题库",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
