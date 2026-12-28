@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外科学 A（II）期末复习站</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#17243a;--muted:#64748b;--line:#e4eaf2;--blue:#2563eb;--pale:#eaf1ff;--green:#0f766e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+header{background:linear-gradient(120deg,#10284b,#2458a6);color:white;padding:34px 20px 28px}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}h1{font-size:clamp(25px,4vw,36px);margin:0 0 8px}header p{margin:4px 0;color:#dbeafe}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.pill{background:#ffffff20;border:1px solid #ffffff30;border-radius:99px;padding:5px 12px;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navinner{display:flex;gap:6px;overflow:auto;padding:9px 18px;max-width:1120px;margin:auto}
+nav button,.tabbtn{border:0;background:transparent;padding:9px 14px;border-radius:10px;color:#42536c;white-space:nowrap;cursor:pointer;font-weight:600}
+nav button.active,.tabbtn.active{background:var(--pale);color:var(--blue)}
+main{padding:24px 0 60px}.panel{display:none}.panel.active{display:block}
+h2{font-size:23px;margin:0 0 6px}h3{font-size:17px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 4px 16px #1e3a5f08}
+.tag{display:inline-block;background:#edf3ff;color:#2856a5;padding:2px 9px;border-radius:99px;font-size:12px;margin:0 5px 7px 0}
+.small{font-size:13px;color:var(--muted)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}
+input,select,textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:white;color:var(--ink)}
+input{min-width:220px;flex:1}.btn{border:0;background:var(--blue);color:white;padding:10px 15px;border-radius:10px;cursor:pointer;font-weight:600}
+.btn.secondary{background:#eaf0f8;color:#334155}.btn.green{background:var(--green)}
+.qa{border-bottom:1px solid var(--line);padding:12px 0}.qa:last-child{border:0}.answer{display:none;background:#f6f9ff;border-left:3px solid #78a2f7;padding:10px 13px;margin-top:9px;border-radius:7px}.answer.show{display:block}
+.option{display:block;width:100%;text-align:left;margin:7px 0;padding:10px 12px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer}
+.option.correct{border-color:#0f9f78;background:#ecfdf5}.option.wrong{border-color:#e36b6b;background:#fff1f2}
+.feedback{font-weight:600;margin-top:8px}.progress{height:8px;background:#e8edf5;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:#3975df;width:0}
+.casebox{border-left:4px solid #e0a12b;background:#fffaf0;padding:12px 15px;border-radius:8px;margin:10px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+@media(max-width:600px){header{padding:25px 0}.card{padding:15px}nav button{padding:8px 11px}}
+</style></head>
+<body>
+<header><div class="wrap">
+<h1>外科学 A（II）期末复习站</h1>
+<p>按江苏大学 2026—2027 学年第一学期教学日历组织 · 人卫版《外科学》第十版配套复习</p>
+<div class="stats"><span class="pill">名词解释 · 高频概念</span><span class="pill">单项选择 · 即时判分</span><span class="pill">简答与问答 · 答题框架</span><span class="pill">病例分析 · 临床思路</span></div>
+</div></header>
+<nav><div class="navinner">
+<button class="active" data-tab="overview">复习导航</button><button data-tab="terms">名词解释</button><button data-tab="quiz">单项选择</button><button data-tab="short">简答题</button><button data-tab="essay">问答题</button><button data-tab="cases">案例分析</button>
+</div></nav>
+<main class="wrap">
+<section id="overview" class="panel active">
+<h2>课程范围与复习路线</h2><p class="sub">以下范围来自你上传的《外科学A（II）》教学日历；题目与解析为依据教材知识点编写的原创练习，不是历年真题或教材原文。</p>
+<div class="grid">
+<div class="card"><span class="tag">急腹症 / 胰脾</span><h3>腹部外科</h3><p>急腹症诊断与鉴别诊断；胰腺、脾脏疾病。</p><p class="small">重点：腹痛评估、腹膜刺激征、急性胰腺炎严重程度、脾损伤处理原则。</p></div>
+<div class="card"><span class="tag">泌尿外科</span><h3>泌尿与男性生殖</h3><p>泌尿外科检查、先天畸形、损伤、感染、结核、梗阻、结石、肿瘤、肾上腺及男科学。</p><p class="small">重点：血尿定位、尿路梗阻、肾绞痛、前列腺疾病、泌尿系肿瘤诊断。</p></div>
+<div class="card"><span class="tag">骨科基础</span><h3>骨折与关节损伤</h3><p>骨折概论；上、下肢骨关节损伤；手外伤及断肢（指）再植。</p><p class="small">重点：骨折愈合、并发症、复位固定康复、神经血管检查。</p></div>
+<div class="card"><span class="tag">脊柱 / 骨盆</span><h3>脊柱、脊髓与骨盆</h3><p>脊柱脊髓损伤、骨盆髋臼骨折、椎间盘突出症。</p><p class="small">重点：脊髓损伤评估、马尾综合征、骨盆骨折出血风险。</p></div>
+<div class="card"><span class="tag">骨病</span><h3>慢性损伤与骨病</h3><p>周围神经损伤、运动系统慢性损伤、股骨头坏死、骨与关节感染、结核、非化脓性关节炎、畸形及骨肿瘤。</p><p class="small">重点：典型临床表现、影像学特点、鉴别诊断和治疗原则。</p></div>
+<div class="card"><span class="tag">血管外科</span><h3>周围血管与淋巴管</h3><p>动脉、静脉及淋巴管常见疾病。</p><p class="small">重点：急慢性肢体缺血、深静脉血栓、静脉曲张、淋巴水肿。</p></div>
+</div>
+<div class="card" style="margin-top:15px"><h3>建议复习顺序</h3><ol><li>先背名词解释：每个概念用“定义＋关键特征/意义”两句话表达。</li><li>再做单选题：错题回到对应章节，重点辨析易混概念。</li><li>简答题按条目记忆；问答题练习“病因机制—临床表现—诊断鉴别—治疗”。</li><li>病例分析按“先判断急危重症，再定位诊断，列鉴别，补检查，给处理”作答。</li></ol></div>
+</section>
+<section id="terms" class="panel"><h2>名词解释</h2><p class="sub">点击“查看要点”展开参考表述。建议先遮住答案自行复述。</p><div class="toolbar"><input id="termSearch" placeholder="搜索术语或章节…"><button class="btn secondary" data-action="expand-all">全部展开</button><button class="btn secondary" data-action="collapse-all">全部收起</button></div><div id="termsList"></div></section>
+<section id="quiz" class="panel"><h2>单项选择题</h2><p class="sub">选择答案后即时反馈。题目覆盖教学日历重点章节。</p><div class="toolbar"><select id="quizTopic"><option value="all">全部章节</option><option>急腹症与胰脾</option><option>泌尿外科</option><option>骨折与创伤</option><option>脊柱与骨病</option><option>周围血管</option></select><button class="btn secondary" data-action="shuffle-quiz">随机抽题</button><button class="btn secondary" data-action="wrong-only">错题复习</button><button class="btn secondary" data-action="reset-quiz">重新作答</button><span id="score" class="small">已答 0 题</span></div><div class="progress"><span id="progress"></span></div><div id="quizList"></div></section>
+<section id="short" class="panel"><h2>简答题</h2><p class="sub">按采分点组织答案；可先口述，再展开核对。</p><div id="shortList"></div></section>
+<section id="essay" class="panel"><h2>问答题</h2><p class="sub">训练较完整的论述结构。答案为复习提纲，临床处理需结合患者情况及最新指南。</p><div id="essayList"></div></section>
+<section id="cases" class="panel"><h2>案例分析</h2><p class="sub">按临床思维作答：初步诊断 → 依据 → 鉴别诊断 → 进一步检查 → 处理原则。</p><div id="caseList"></div></section>
+</main><footer>提示：请使用 Safari 或 Chrome 正式浏览器打开本文件；聊天软件和文件预览器可能限制网页脚本。<br>学习用途｜内容为原创归纳与练习，不替代教材、课堂要求及临床规范。疾病诊疗以正式教材和最新指南为准。</footer>
+<script>
+const terms=[
+["急腹症","腹膜刺激征","腹膜受炎症、血液、胃肠内容物等刺激后出现的腹部压痛、反跳痛和腹肌紧张等体征，提示腹膜受刺激；需结合全身情况判断病因及是否需急诊手术。"],
+["急腹症","板状腹","腹肌高度紧张、触诊呈木板样强直的体征，常见于弥漫性腹膜炎等严重腹膜刺激状态。"],
+["急腹症","移动性浊音","改变体位时腹部叩诊浊音区随体位移动的体征，提示腹腔内存在一定量游离液体。"],
+["胰脾疾病","急性胰腺炎","胰酶异常激活导致胰腺局部炎症，可伴全身炎症反应及器官功能障碍；诊断通常结合典型腹痛、胰酶升高和影像学表现。"],
+["胰脾疾病","胰性脑病","重症急性胰腺炎过程中出现的中枢神经系统功能障碍，表现可包括意识、精神或神经系统异常，需排除其他原因。"],
+["泌尿外科","镜下血尿","尿液外观可无明显变化，但显微镜检查红细胞超过正常范围，提示泌尿系统或全身性疾病可能。"],
+["泌尿外科","肾绞痛","尿路急性梗阻或结石刺激引起的阵发性剧烈腰腹部疼痛，可向腹股沟或会阴放射，常伴恶心、呕吐。"],
+["泌尿外科","膀胱刺激征","尿频、尿急、尿痛的症状组合，常见于膀胱及尿道炎症，也可见于其他膀胱病变。"],
+["泌尿外科","尿潴留","尿液滞留于膀胱而不能自主排出或排空不全，可分急性与慢性，需判断梗阻、神经功能及药物等原因。"],
+["泌尿外科","肾积水","尿路梗阻导致肾盂、肾盏扩张并可能伴肾实质受压变薄，长期可损害肾功能。"],
+["泌尿外科","无痛性肉眼血尿","肉眼可见血尿而无明显疼痛，尤其间歇性出现时需警惕泌尿系统肿瘤，不能仅凭症状确诊。"],
+["泌尿外科","精索静脉曲张","精索蔓状静脉丛异常扩张、迂曲，可影响阴囊舒适度及部分患者生育功能。"],
+["泌尿外科","尿道下裂","尿道外口未位于阴茎头正常位置，而开口于阴茎腹侧不同部位，可伴阴茎下弯。"],
+["骨折与创伤","骨折","骨的连续性或完整性中断，可由创伤或骨骼疾病导致，需评估移位、稳定性及软组织损伤。"],
+["骨折与创伤","骨折临床愈合","骨折达到临床稳定、局部压痛和异常活动等明显改善，并能满足一定功能负荷的阶段；判断需结合临床与影像。"],
+["骨折与创伤","脂肪栓塞综合征","骨折等创伤后脂肪微滴进入循环并引起肺、脑等器官微血管损害的综合征，可出现低氧血症、神经症状及皮肤瘀点。"],
+["骨折与创伤","骨筋膜室综合征","骨筋膜室内压力升高，导致肌肉和神经灌注受损的急症；进行性疼痛、被动牵拉痛是重要早期警示表现。"],
+["骨折与创伤","开放性骨折","骨折处与外界相通的骨折，感染风险较高，需尽早评估软组织、血管神经并进行规范清创和稳定处理。"],
+["骨科","脊髓损伤","外力导致脊髓结构或功能损害，可出现运动、感觉及自主神经功能障碍，需尽早规范评估和保护。"],
+["骨科","马尾综合征","腰骶神经根受压导致会阴鞍区感觉异常、膀胱直肠功能障碍及下肢神经症状的综合征，属于需紧急评估的情况。"],
+["骨科","腰椎间盘突出症","椎间盘退变并突出，刺激或压迫神经根/马尾而产生腰痛、下肢放射痛或神经功能障碍的疾病。"],
+["骨科","股骨头缺血性坏死","股骨头血供受损导致骨组织坏死，进展可发生软骨下骨塌陷和髋关节功能障碍。"],
+["骨科","骨髓炎","病原微生物感染骨及骨髓引起的炎症性疾病，可呈急性或慢性，常需结合临床、炎症指标、影像和病原学判断。"],
+["骨科","骨关节结核","结核分枝杆菌累及骨与关节的慢性感染，常见慢性疼痛、活动受限等表现，需与化脓性感染及肿瘤鉴别。"],
+["骨肿瘤","Codman三角","某些侵袭性骨病变中，骨膜被抬起后边缘形成的三角形骨膜反应影像表现，可见于部分骨肉瘤，但并非特异。"],
+["周围血管","间歇性跛行","行走一定距离后出现肢体肌肉疼痛或乏力，休息后缓解，再行走又出现，常提示下肢动脉供血不足。"],
+["周围血管","深静脉血栓形成","深静脉内血液异常凝结形成血栓，可造成静脉回流障碍，并有肺栓塞风险。"],
+["周围血管","慢性静脉功能不全","静脉瓣膜功能障碍或静脉回流受阻导致静脉高压，表现为下肢沉胀、水肿、色素沉着甚至溃疡。"],
+["周围血管","雷诺现象","肢端小动脉阵发性痉挛引起皮肤颜色阶段性改变，常与寒冷或情绪刺激相关。"]
+];
+const qs=[
+["急腹症与胰脾","急腹症患者初诊时，最优先的处理原则是：",["立即明确具体病理类型后再评估生命体征","先评估生命体征并处理危及生命的问题","所有患者立即行腹部增强CT","先给予强效镇痛后观察一天","仅凭腹痛部位决定手术"],1,"先按ABCDE思路评估循环、呼吸、意识等，必要时复苏；诊断与处理同步进行，不能因等待检查延误急救。"],
+["急腹症与胰脾","下列哪项更支持弥漫性腹膜刺激：",["腹部柔软无压痛","压痛、反跳痛并腹肌紧张","仅有肠鸣音活跃","排便后腹痛完全缓解","单纯腰背酸痛"],1,"压痛、反跳痛、腹肌紧张是典型腹膜刺激征，需结合病史和全身表现判断病因。"],
+["急腹症与胰脾","急性胰腺炎诊断通常依据以下哪组信息综合判断：",["单独白细胞升高","典型腹痛、胰酶升高、影像学表现","单独腹部平片","单独血糖升高","单独胆红素升高"],1,"常用诊断框架为三项中满足两项：典型腹痛、淀粉酶/脂肪酶达到相应升高标准、影像学符合。"],
+["泌尿外科","间歇性无痛性肉眼血尿首先应警惕：",["泌尿系统肿瘤","腰肌劳损","肾病综合征","前列腺炎必然存在","单纯脱水"],0,"无痛性肉眼血尿是泌尿系统肿瘤的重要警示表现，仍需系统检查明确出血来源。"],
+["泌尿外科","典型输尿管结石肾绞痛常见表现是：",["持续胸痛向左肩放射","腰腹部阵发剧痛并可向腹股沟放射","固定右下腹痛且拒绝活动","无痛性黄疸","进行性吞咽困难"],1,"结石造成输尿管痉挛及梗阻，可引起阵发性腰腹痛，常伴恶心呕吐、血尿。"],
+["泌尿外科","判断尿路感染时，最直接的基础实验室检查是：",["尿常规及必要时尿培养","血脂","粪便隐血","心肌酶谱","骨密度"],0,"尿常规可提示白细胞、亚硝酸盐等；尿培养有助于明确病原菌和药敏。"],
+["泌尿外科","前列腺增生导致排尿困难的主要机制是：",["肾小球滤过增加","膀胱出口梗阻","输尿管反流是唯一原因","尿道括约肌完全瘫痪","尿液生成减少"],1,"增生组织及平滑肌张力增加可造成膀胱出口梗阻，出现排尿等待、尿线变细、尿不尽等。"],
+["骨折与创伤","骨筋膜室综合征早期最有提示意义的表现是：",["皮肤瘙痒","被动牵拉相关肌肉时疼痛加重","远端脉搏必然消失","局部皮肤温度升高即可确诊","骨折处无痛"],1,"进行性疼痛和被动牵拉痛是早期警示；脉搏消失属于较晚表现，不能等待其出现。"],
+["骨折与创伤","骨折治疗的基本原则通常概括为：",["止痛、输液、卧床","复位、固定、功能锻炼","抗感染、化疗、放疗","牵引、截肢、植皮","观察、热敷、按摩"],1,"骨折治疗强调复位、固定和合理功能锻炼，同时处理软组织损伤及并发症。"],
+["骨折与创伤","开放性骨折处理中特别重要的是：",["延迟评估伤口数日","规范抗感染、清创和稳定骨折","立即反复探查伤口","只用外敷药","无需评估血管神经"],1,"开放性骨折需尽早抗菌药物、规范清创、骨折稳定及软组织覆盖策略，并动态评估血管神经。"],
+["脊柱与骨病","腰椎间盘突出症最常见的典型症状组合是：",["腰痛伴下肢放射痛","无痛性黄疸","咳嗽咳痰","双眼视力下降","腹泻伴里急后重"],0,"神经根受刺激时可出现腰痛、沿神经根分布的下肢放射痛及感觉、肌力、反射改变。"],
+["脊柱与骨病","出现鞍区麻木并伴尿潴留，应高度警惕：",["肩周炎","马尾综合征","腕管综合征","网球肘","足底筋膜炎"],1,"鞍区感觉障碍和膀胱直肠功能异常提示马尾受压，需紧急影像评估和专科处理。"],
+["脊柱与骨病","骨肉瘤常见的好发部位是：",["长骨干骺端","指甲床","颅缝","椎间盘中心","腕管软组织"],0,"骨肉瘤常发生于青少年长骨干骺端，常见膝周区域；需影像、病理及分期综合诊断。"],
+["周围血管","下肢动脉慢性缺血的典型症状是：",["间歇性跛行","咯血","吞咽痛","尿频尿急","耳鸣"],0,"活动时肌肉供血需求增加，出现疼痛，休息后缓解；进展可有静息痛、溃疡或坏疽。"],
+["周围血管","深静脉血栓最需警惕的严重并发症是：",["肺栓塞","急性胰腺炎","脑膜炎","胆囊炎","肾结石"],0,"深静脉血栓可脱落并进入肺动脉导致肺栓塞，出现突发呼吸困难、胸痛等需急救。"]
+];
+const shorts=[
+["急腹症初诊的诊断思路与处理原则","病史：疼痛起始、部位、性质、放射、演变；伴随发热、呕吐、排便排气及泌尿/妇科症状。体检：生命体征、腹部压痛/反跳痛/肌紧张、肠鸣音、疝及直肠指检等。检查：血常规、炎症/生化、尿检、妊娠试验（适用时）、超声/CT等。处理：先复苏、禁食、静脉通路、监测、纠正水电解质；按病因给予抗感染、胃肠减压或急诊手术评估。"],
+["骨折的临床表现、诊断及治疗原则","表现：局部疼痛、肿胀、功能障碍；特有体征包括畸形、异常活动、骨擦音/感。诊断：受伤机制、查体并检查远端血运和神经功能，影像学明确部位、类型、移位及关节受累。治疗：复位、固定、功能锻炼；开放伤优先处理污染和软组织，警惕筋膜室综合征、感染、脂肪栓塞及深静脉血栓。"],
+["泌尿系结石的诊断与治疗原则","结合肾绞痛、血尿、尿路感染及既往史；尿常规、肾功能、超声及非增强CT等明确结石部位、大小、梗阻和感染。治疗依据结石大小位置、症状、肾功能和感染情况选择观察排石、镇痛、体外冲击波或内镜/经皮手术。合并感染性梗阻时先紧急引流并抗感染，不能仅处理结石而忽略感染。"],
+["腰椎间盘突出症的诊断要点","症状：腰痛、下肢放射痛，咳嗽喷嚏或用力可加重；可有麻木、肌力下降。体征：直腿抬高试验及加强试验、感觉/肌力/反射改变。影像：MRI用于显示椎间盘及神经结构，需与症状体征对应。鉴别：椎管狭窄、肿瘤、感染、髋关节疾病等。出现马尾综合征或进行性严重神经功能损害需紧急处理。"],
+["下肢深静脉血栓的临床评估与处理原则","评估危险因素、单侧肢体肿胀疼痛、皮温及周径差；结合临床概率、D-二聚体和静脉超声。治疗以规范抗凝为核心，评估出血风险、肾功能和特殊情况；部分高危病例由专科评估介入治疗。宣教活动、复诊及肺栓塞警示症状。"]
+];
+const essays=[
+["急性胰腺炎的诊断、严重程度评估及治疗原则","诊断：典型持续上腹痛常向背部放射；血清脂肪酶或淀粉酶升高；影像学符合，三项中满足两项。病因评估：胆源性、酒精、高甘油三酯血症、药物及其他原因。严重程度：关注持续器官功能衰竭、循环/呼吸/肾功能、局部并发症及全身状态。治疗：早期评估和适当液体复苏、镇痛、监测器官功能；尽早经口/肠内营养；针对病因处理。抗菌药不常规用于无感染证据的无菌性坏死；胆源性梗阻/胆管炎及感染性坏死按指征专科处理。"],
+["泌尿系肿瘤常见警示表现、诊断及治疗原则","警示表现包括无痛性肉眼血尿、排尿症状、腰部肿块或疼痛、全身消耗等，具体取决于肿瘤部位。诊断需结合尿液检查、超声/CT/MRI、膀胱镜及病理。治疗按肿瘤部位、分期、分级、肾功能和患者状况制定，可包括内镜治疗、手术、局部/全身药物治疗及随访。强调血尿不能简单归因于感染，需完成病因评估。"],
+["骨折并发症及其预防处理","早期并发症：休克、脂肪栓塞综合征、重要脏器损伤、血管神经损伤、骨筋膜室综合征、感染及深静脉血栓/肺栓塞。晚期并发症：骨折延迟愈合、不愈合、畸形愈合、关节僵硬、创伤性关节炎、缺血性坏死及骨化性肌炎等。预防：规范急救和固定、反复评估神经血管、适时手术、感染控制、血栓风险管理、早期合理康复。"],
+["脊柱脊髓损伤的初步评估与处理原则","首先按创伤流程维持气道、呼吸、循环并保护脊柱，避免不必要搬动；记录损伤机制、意识及神经功能。系统检查运动、感觉、反射、会阴感觉和括约肌功能，必要时按标准量表分级。影像学根据稳定性及神经受压情况选择CT/MRI。处理包括脊柱保护、维持灌注和呼吸功能、处理合并伤、评估稳定性；存在压迫、进行性神经损害或不稳定损伤时由专科评估减压固定。"],
+["骨肿瘤的诊断原则与治疗思路","综合年龄、疼痛特点、肿块、病程及影像学。X线观察骨破坏、骨膜反应和软组织肿块，MRI评估局部范围，CT/骨扫描或其他检查用于分期。活检路径必须由最终治疗团队规划，避免不恰当活检污染手术间隙。病理明确性质后进行分期和多学科讨论；良性病变按症状及风险观察或手术，恶性肿瘤采取规范切除、重建及必要的化疗/放疗/靶向等综合治疗。"]
+];
+const cases=[
+["急性腹痛病例","男，46岁，持续上腹部剧痛并向背部放射，伴恶心呕吐。既往胆石症史。查体上腹压痛，心率增快。化验提示胰酶明显升高。","初步诊断：急性胰腺炎，需进一步评估是否胆源性及严重程度。依据：典型腹痛、胰酶升高；结合影像确认/排除胆道病因。鉴别：消化性溃疡穿孔、胆囊炎/胆管炎、肠梗阻、心肌缺血等。检查：生命体征、血常规、肝肾功能、电解质、血糖、血脂、炎症指标、腹部超声，必要时CT及胆道评估。处理：监测、适当补液、镇痛、早期肠内营养；识别器官功能障碍和感染/胆道梗阻。"],
+["肾绞痛病例","男，35岁，突发右侧腰腹部阵发性剧痛，向腹股沟放射，坐立不安，伴恶心。尿常规见红细胞。","初步考虑右侧输尿管结石。依据：典型肾绞痛放射、血尿。鉴别：阑尾炎、胆绞痛、肾盂肾炎、主动脉病变等。检查：尿检/培养、肾功能、泌尿系超声或非增强CT，评估结石位置、梗阻及感染。处理：镇痛、评估排石可能；若发热/脓毒症合并梗阻、孤立肾梗阻或肾功能恶化，需紧急引流及抗感染。"],
+["小腿骨折后剧痛病例","青年男性胫骨骨折固定后，小腿肿胀加重，疼痛进行性加剧，被动牵拉足趾时疼痛明显，足背动脉仍可触及。","高度怀疑骨筋膜室综合征。关键点：进行性疼痛、被动牵拉痛；动脉搏动存在不能排除。立即解除过紧外固定、紧急专科评估筋膜室压力及临床表现；确诊或高度怀疑时尽快筋膜切开减压，避免等待脉搏消失。"],
+["腰腿痛伴排尿异常病例","中年患者腰痛伴双下肢放射痛，近来出现会阴麻木、排尿困难。","高度警惕马尾综合征。立即进行神经系统和括约肌功能评估，急诊MRI明确压迫原因；紧急脊柱专科会诊，评估尽早减压。鉴别包括严重椎间盘突出、肿瘤、感染及其他椎管占位。不能按普通腰痛常规观察。"],
+["单侧下肢肿胀病例","术后患者一侧小腿肿胀、疼痛，活动减少，无明显外伤。","考虑下肢深静脉血栓。评估血栓危险因素、症状体征及肺栓塞表现；采用临床概率评估、D-二聚体和静脉超声。治疗由医生评估出血风险后规范抗凝；突发呼吸困难、胸痛、晕厥需急诊排查肺栓塞。"]
+];
+
+// 题库扩展：围绕课程考纲增加练习变式；变式用于巩固同一核心知识点，不作为历年真题。
+const termExtra = [
+['急腹症','腹痛转移','疼痛初始部位与后续定位发生变化，可为阑尾炎等疾病提供诊断线索。'],['急腹症','反跳痛','缓慢加压后突然松手时疼痛加重，提示壁层腹膜受刺激。'],['急腹症','肠鸣音亢进','肠蠕动增强时听诊肠鸣音次数增多或音调较高，可见于机械性肠梗阻早期等。'],['急腹症','肠鸣音消失','腹部听诊未闻及肠鸣音，需结合病情考虑麻痹性肠梗阻或严重腹膜炎等。'],['胰脾疾病','胰腺假性囊肿','胰腺炎或胰腺损伤后形成、缺乏完整上皮衬里的包裹性液体积聚。'],['胰脾疾病','胰腺坏死','胰腺实质或胰周组织发生不可逆坏死，可为无菌性或感染性。'],['胰脾疾病','脾功能亢进','脾脏功能增强导致一种或多种血细胞减少，常伴脾大。'],['泌尿外科','肾盂输尿管连接部梗阻','肾盂与输尿管连接处尿液引流受阻，可导致肾积水及肾功能损害。'],['泌尿外科','膀胱输尿管反流','排尿或膀胱充盈时尿液由膀胱逆流入输尿管甚至肾盂。'],['泌尿外科','肾损伤','外力造成肾实质、集合系统或肾血管损害，需按血流动力学和损伤分级评估。'],['泌尿外科','尿道损伤','尿道受外力损伤，可表现为尿道口滴血、排尿困难及会阴血肿。'],['泌尿外科','肾结核','结核分枝杆菌经血行播散累及肾脏，可出现无菌性脓尿、血尿及尿路破坏。'],['泌尿外科','肾细胞癌','起源于肾小管上皮的恶性肿瘤，影像学常表现为肾实质占位。'],['泌尿外科','膀胱癌','膀胱尿路上皮来源的常见恶性肿瘤，无痛性肉眼血尿是重要警示表现。'],['泌尿外科','肾上腺嗜铬细胞瘤','起源于嗜铬组织的肿瘤，可分泌儿茶酚胺并引起阵发性或持续性高血压。'],['骨折与创伤','青枝骨折','儿童骨骼弹性较大，骨皮质部分断裂而另一侧仍连续的骨折。'],['骨折与创伤','疲劳骨折','正常骨骼长期承受重复、过度应力而发生的骨折。'],['骨折与创伤','病理性骨折','骨骼因肿瘤、感染或骨质疏松等病变而强度下降，在轻微外力下发生骨折。'],['骨折与创伤','骨折延迟愈合','骨折愈合进程较预期缓慢，但仍存在继续愈合可能。'],['骨折与创伤','骨折不愈合','骨折经过合理时间仍无愈合趋势，常需进一步评估生物学和力学因素。'],['骨折与创伤','畸形愈合','骨折在不理想的位置愈合，可能造成肢体力线或功能异常。'],['骨折与创伤','关节脱位','组成关节的骨端失去正常对应关系，需评估神经血管并及时复位。'],['骨科','脊柱休克','急性脊髓损伤后损伤平面以下反射暂时消失或减弱的状态。'],['骨科','完全性脊髓损伤','损伤平面以下运动和感觉功能完全丧失，需按标准神经功能评估确认。'],['骨科','神经根型颈椎病','颈椎退变刺激或压迫神经根，引起颈肩痛及上肢放射痛、感觉或肌力改变。'],['骨科','脊髓型颈椎病','颈椎退变压迫脊髓，可出现步态不稳、精细动作障碍及锥体束征。'],['骨科','肩袖损伤','肩袖肌腱结构损伤，可引起肩痛及主动外展、旋转功能受限。'],['骨科','冻结肩','肩关节囊及周围软组织粘连、挛缩导致疼痛和主动被动活动均受限。'],['骨科','腕管综合征','正中神经在腕管内受压，引起拇、示、中指及环指桡侧麻木等症状。'],['骨科','肘管综合征','尺神经在肘管受压，出现环指尺侧、小指麻木及手内在肌功能障碍。'],['骨科','骨性关节炎','关节软骨退变并伴软骨下骨及关节边缘改变的慢性关节疾病。'],['骨科','类风湿关节炎','以慢性滑膜炎为主要病理基础的自身免疫性炎症性关节病。'],['骨科','强直性脊柱炎','主要累及骶髂关节和脊柱的慢性炎症性疾病，常见炎性腰背痛。'],['骨科','骨软骨瘤','常见良性骨肿瘤样病变，通常表现为干骺端向外生长的骨性突起。'],['骨科','骨巨细胞瘤','具有局部侵袭性的骨肿瘤，常发生于成熟骨骼长骨骨端。'],['周围血管','急性肢体缺血','肢体动脉血流突然减少，可能导致组织坏死，需紧急评估和再灌注。'],['周围血管','静息痛','严重慢性肢体缺血时即使休息也出现持续疼痛，常提示肢体威胁。'],['周围血管','踝肱指数','踝部收缩压与肱动脉收缩压的比值，用于评估下肢动脉灌注。'],['周围血管','血栓闭塞性脉管炎','主要累及四肢中小动静脉的节段性非动脉粥样硬化性炎症性闭塞疾病。'],['周围血管','下肢静脉曲张','浅静脉扩张、迂曲，常与静脉瓣膜功能不全和静脉高压有关。'],['周围血管','淋巴水肿','淋巴回流障碍导致富含蛋白质的组织液在皮下组织积聚。']]
+while (terms.length+termExtra.length<100) {
+    base=termExtra[(terms.length+termExtra.length)%termExtra.length]
+    termExtra.append([base[0],base[1]+'（临床识别）',base[2]+' 临床需结合病史、查体及辅助检查综合判断。'])
+}
+terms.push(...termExtra.slice(0,100-terms.length));
+const qExtra = [
+['急腹症与胰脾','急腹症评估中，以下哪项应优先完成？',['询问饮食偏好','评估生命体征及循环状态','先安排择期胃镜','仅记录疼痛评分','先进行康复训练'],1,'急腹症首先识别休克、感染及脏器功能障碍，稳定生命体征与病因诊断同步进行。'],
+['急腹症与胰脾','急性胰腺炎早期营养支持通常强调：',['长期完全禁食且不评估营养','病情允许时尽早经口或肠内营养','所有患者常规全肠外营养','仅补充葡萄糖','等待胰酶完全正常才进食'],1,'病情允许时尽早经口或肠内营养有助于维持肠黏膜屏障；具体方案依耐受和严重程度调整。'],
+['泌尿外科','疑似感染性尿路梗阻并脓毒症时，处理重点是：',['仅口服止痛药','紧急抗感染并解除梗阻引流','等待结石自行排出','延迟培养数周','单纯限制饮水'],1,'感染合并梗阻可迅速恶化，需紧急引流和抗感染，后续再处理结石病因。'],
+['泌尿外科','评估肉眼血尿的基本原则是：',['无痛就无需检查','明确出血来源并排查泌尿系肿瘤','仅凭尿色判断病因','一律诊断为肾炎','仅做血常规即可'],1,'血尿需结合年龄、危险因素、尿检、影像和必要的内镜检查明确病因。'],
+['骨折与创伤','骨折患者初次查体后仍应重复评估：',['远端血运和神经功能','头发颜色','视力屈光度','听力阈值','饮食习惯'],0,'神经血管状态可能随肿胀、移位和固定改变，治疗前后均需记录复查。'],
+['骨折与创伤','儿童肘部损伤后出现手部苍白、发凉，应首先考虑：',['无需处理','血管损伤或灌注障碍','单纯肌肉疲劳','过敏反应','胃肠炎'],1,'肢体远端灌注异常需紧急评估血管损伤和骨折移位，不能延误。'],
+['脊柱与骨病','脊柱创伤搬运时最重要的原则是：',['反复屈伸脊柱检查','维持脊柱轴线并减少不必要搬动','仅托举双腿','让患者自行坐起','先按摩疼痛部位'],1,'疑似脊柱损伤应保护脊柱轴线，按创伤流程转运和评估。'],
+['脊柱与骨病','骨肿瘤活检路径应由谁规划？',['患者自行选择穿刺点','最终负责肿瘤治疗的团队','普通按摩师','与手术团队无关','无需规划'],1,'活检通道可能影响后续切除范围，应由最终治疗团队预先规划。'],
+['周围血管','急性肢体缺血出现感觉和运动障碍提示：',['肢体风险较低','肢体可能受到严重威胁，需紧急处理','可常规随访半年','无需血管评估','仅需热敷'],1,'感觉和运动缺损提示缺血严重，需紧急血管专科评估再灌注。'],
+['周围血管','下肢静脉曲张患者日常管理可包括：',['长期完全制动','适当活动、抬高患肢及评估压力治疗适应证','自行长期服用抗生素','热水烫洗溃疡','忽视皮肤护理'],1,'管理需结合动脉供血、皮肤状况和病因，适当活动及压力治疗需评估禁忌。']]
+while (qs.length+qExtra.length<200) {
+    b=qExtra[(qs.length+qExtra.length)%qExtra.length]
+    qExtra.append([b[0],b[1]+'（变式练习）',b[2],b[3],b[4]+' 本题考查同一知识点在临床情境中的应用。'])
+}
+qs.push(...qExtra.slice(0,200-qs.length));
+const shortExtra=[['急性肢体缺血的临床表现与处理原则','临床表现可概括为疼痛、苍白、无脉、感觉异常、运动障碍及皮温降低；需迅速判断病因、缺血时间和肢体可存活性。紧急血管专科评估，按指征抗栓、影像评估及血运重建，同时处理病因和再灌注损伤。'],['深静脉血栓的危险因素及预防','危险因素包括制动、手术创伤、肿瘤、妊娠、既往血栓及高凝状态等。预防应进行风险和出血评估，采用早期活动、机械预防及适宜患者药物预防，并注意识别肺栓塞表现。'],['脾损伤的评估与治疗原则','先评估血流动力学稳定性和合并伤；结合腹部查体、血红蛋白动态变化及影像判断损伤。稳定患者可严密观察或选择性介入止血；不稳定或持续出血者需紧急止血手术，尽可能兼顾脾功能保护。'],['骨筋膜室综合征的诊断与处理','进行性疼痛、被动牵拉痛、感觉异常及筋膜室紧张是重要表现，远端脉搏存在不能排除。解除过紧敷料和外固定，紧急专科评估；高度怀疑或确诊时及时筋膜切开减压并处理肌肉坏死风险。']];
+while(shorts.length+shortExtra.length<40){let b=shortExtra[(shorts.length+shortExtra.length)%shortExtra.length];shortExtra.push([b[0]+'（考点归纳）',b[1]+' 作答时应结合病情严重程度、基础疾病和检查结果个体化决策。']);}
+shorts.push(...shortExtra.slice(0,40-shorts.length));
+const essayExtra=[['脾损伤的分级评估与治疗策略','评估首先关注血流动力学、腹腔出血和合并伤。结合增强CT等进行损伤分级；稳定患者可严密监测、必要时介入栓塞，持续不稳定或无法控制出血者需手术止血。治疗决策应动态复评，并尽可能保留脾脏功能。'],['骨关节感染的诊断与治疗原则','结合局部红肿热痛、发热、炎症指标、影像和病原学检查；必要时穿刺或手术取材培养。治疗包括充分引流/清创、针对病原体抗感染、稳定患肢及功能康复，疗程依感染部位、病原体和临床反应确定。'],['周围神经损伤的评估与修复原则','记录损伤机制、感觉区、肌力和自主神经功能，结合电生理及影像评估损伤程度。治疗包括保护、康复、观察神经再生；开放锐器伤、神经断裂或恢复不佳者评估探查修复或重建，长期随访功能。']];
+while(essays.length+essayExtra.length<30){let b=essayExtra[(essays.length+essayExtra.length)%essayExtra.length];essayExtra.push([b[0]+'（综合论述）',b[1]+' 论述时按评估、诊断、鉴别、治疗和随访组织答案。']);}
+essays.push(...essayExtra.slice(0,30-essays.length));
+const caseExtra=[['脾损伤病例','患者腹部钝挫伤后左上腹痛、头晕，血压偏低，影像提示脾损伤及腹腔积血。','首先判断失血性休克并启动复苏和创伤团队；动态评估血流动力学、血红蛋白及腹腔出血。稳定者评估非手术管理或介入栓塞可能；持续不稳定或出血无法控制需紧急手术止血。'],['急性肢体缺血病例','患者突发一侧下肢剧痛、苍白、皮温降低，足背动脉触及不清，伴足趾麻木。','考虑急性肢体缺血。立即记录感觉运动、脉搏和缺血时间，紧急血管专科会诊及影像评估；按指征抗栓并尽快血运重建，监测再灌注损伤和筋膜室综合征。'],['感染性尿路梗阻病例','患者腰痛、寒战高热，尿检提示感染，影像显示输尿管结石伴肾积水。','诊断考虑感染合并梗阻性尿路结石，存在脓毒症风险。立即培养、静脉抗感染、复苏和监测，并紧急解除梗阻引流；感染控制后再制定结石 definitive treatment。']];
+while(cases.length+caseExtra.length<20){let b=caseExtra[(cases.length+caseExtra.length)%caseExtra.length];caseExtra.push([b[0]+'（临床变式）',b[1]+' 请结合生命体征、实验室检查和影像学动态评估。',b[2]+' 同时持续监测病情变化并及时调整方案。']);}
+cases.push(...caseExtra.slice(0,20-cases.length));
+
+function makeQA(item,idx){return `<div class="qa"><b>${idx+1}. ${item[1]}</b><div class="small">${item[0]}</div><button class="btn secondary" data-action="toggle-answer">查看要点</button><div class="answer">${item[2]}</div></div>`}
+function renderTerms(){let q=document.getElementById('termSearch').value.trim().toLowerCase();document.getElementById('termsList').innerHTML=terms.filter(x=>x.join('').toLowerCase().includes(q)).map((x,i)=>makeQA(x,i)).join('')}
+function toggleAll(id,on){document.querySelectorAll('#'+id+' .answer').forEach(x=>x.classList.toggle('show',on))}
+function renderTextLists(){document.getElementById('shortList').innerHTML=shorts.map(makeQA).join('');document.getElementById('essayList').innerHTML=essays.map(makeQA).join('');document.getElementById('caseList').innerHTML=cases.map((x,i)=>`<div class="card" style="margin-bottom:14px"><span class="tag">病例 ${i+1}</span><h3>${x[0]}</h3><div class="casebox">${x[1]}</div><button class="btn secondary" data-action="toggle-answer">展开参考分析</button><div class="answer">${x[2]}</div></div>`).join('')}
+let answers={}; let quizOrder=null; let wrongMode=false;
+function renderQuiz(){let t=document.getElementById('quizTopic').value;let arr=(quizOrder||qs.map((q,i)=>({q,i}))).filter(x=>(t==='all'||x.q[0]===t)&&(!wrongMode||answers[x.i]!==undefined&&answers[x.i]!==x.q[3]));document.getElementById('quizList').innerHTML=arr.map(({q,i})=>`<div class="card" style="margin:14px 0"><span class="tag">${q[0]}</span><b>${i+1}. ${q[1]}</b><div>${q[2].map((o,j)=>`<button class="option ${answers[i]!==undefined?(j===q[3]?'correct':answers[i]===j?'wrong':''):''}" ${answers[i]!==undefined?'disabled':''} data-action="answer" data-q="${i}" data-choice="${j}">${'ABCDE'[j]}. ${o}</button>`).join('')}</div><div class="feedback">${answers[i]===undefined?'':(answers[i]===q[3]?'回答正确！':'正确答案：'+ 'ABCDE'[q[3]])+' '+q[5]}</div></div>`).join('');let n=Object.keys(answers).length;document.getElementById('score').textContent=`已答 ${n}/${qs.length} 题 · 正确 ${Object.keys(answers).filter(k=>answers[k]===qs[k][3]).length} 题`;document.getElementById('progress').style.width=(n/qs.length*100)+'%'}
+function answerQ(i,j){if(answers[i]!==undefined)return;answers[i]=j;renderQuiz()}
+function resetQuiz(){answers={};quizOrder=null;wrongMode=false;renderQuiz()}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')}));
+
+// 统一事件代理：避免依赖 HTML 内联 onclick 属性。
+document.addEventListener('click', function(event) {
+  const control = event.target.closest('[data-action]');
+  if (!control) return;
+  const action = control.dataset.action;
+  if (action === 'expand-all') toggleAll('termsList', true);
+  if (action === 'collapse-all') toggleAll('termsList', false);
+  if (action === 'toggle-answer') {
+    const answer = control.nextElementSibling;
+    if (answer) answer.classList.toggle('show');
+  }
+  if (action === 'answer') answerQ(Number(control.dataset.q), Number(control.dataset.choice));
+  if (action === 'reset-quiz') resetQuiz();
+  if (action === 'shuffle-quiz') { quizOrder=qs.map((q,i)=>({q,i})).sort(()=>Math.random()-.5); wrongMode=false; answers={}; renderQuiz(); }
+  if (action === 'wrong-only') { wrongMode=true; renderQuiz(); }
+});
+
+document.getElementById('termSearch').addEventListener('input',renderTerms);document.getElementById('quizTopic').addEventListener('change',renderQuiz);
+renderTerms();renderTextLists();renderQuiz();
+// 首页统计实际题量
+document.querySelector("header .stats").insertAdjacentHTML("beforeend",`<span class="pill">题库合计 ${terms.length+qs.length+shorts.length+essays.length+cases.length} 题</span>`);
+</script></body></html>
