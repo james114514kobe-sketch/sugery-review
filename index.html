@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10284b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="外科学复习"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml">
 <title>外科学 A（II）期末复习站</title>
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#17243a;--muted:#64748b;--line:#e4eaf2;--blue:#2563eb;--pale:#eaf1ff;--green:#0f766e}
@@ -194,4 +194,4 @@ document.getElementById('termSearch').addEventListener('input',renderTerms);docu
 renderTerms();renderTextLists();renderQuiz();
 // 首页统计实际题量
 document.querySelector("header .stats").insertAdjacentHTML("beforeend",`<span class="pill">题库合计 ${terms.length+qs.length+shorts.length+essays.length+cases.length} 题</span>`);
-</script></body></html>
+</script><script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(err => console.warn("离线缓存注册失败：", err))); }</script></body></html>
